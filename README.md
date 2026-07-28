@@ -7,7 +7,7 @@ This is a simple Unity project designed to provide a clean starting point to dev
 - Open XR Plugin
 - Meta XR Core SDK
 
-**Unity Version:** 2022.3 LTS
+**Unity Version:** 6.3 LTS
 
 **Platform Target:** Windows, MacOS & Linux
 
@@ -15,7 +15,7 @@ Scenes Included:
 - BasicScene – A basic scene with an XR rig and a plane.
 - XRDemoScene - A scene containing demonstrations of several different interaction and locomotion techniques
 
-For those who wish to use Meta XR SDK, sample scenes can be found in "Assets > Samples > Meta XR Core SDK > 77.0.0 > Sample Scenes"
+For those who wish to use the Meta XR SDK sample scenes, import them from the Package Manager: select "Meta XR Core SDK" > Samples > Import (they are not bundled with this project).
 
 ## Getting Started
 To get this project up and running:
@@ -23,7 +23,7 @@ To get this project up and running:
 1. Clone the Repository
 
 ```css
-git clone https://github.com/drew-edgar/xri-ae2-starter.git
+git clone https://github.com/mark-mcg/xri-ae2-starter.git
 ```
 2. Open in Unity
 
