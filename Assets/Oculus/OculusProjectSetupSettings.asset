@@ -16,7 +16,8 @@ MonoBehaviour:
     keys:
     - Meta.XR.SDK.8db8cf1c07b527f551efa1fb446c51ba.Ignored.Standalone
     - Meta.XR.SDK.2c1087c97db89ff7a44ab885abde9fb7.Ignored.Standalone
-    values: 0101
+    - Meta.XR.SDK.a47596ba0bb99fdc187f42b7be7b1542.Ignored.Standalone
+    values: 010101
   intProperties:
     keys: []
     values: 
